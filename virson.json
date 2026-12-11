@@ -1,0 +1,28 @@
+{
+  // App ka internal version number.
+  // Har new release par ise increase karna zaroori hai.
+  "versionCode": 2,
+
+  // Users ko dikhne wala version name.
+  "versionName": "1.1.0",
+
+  // Update ka type:
+  // "optional" = User update skip kar sakta hai.
+  // "mandatory" = Update ke bina app use nahi kar sakta.
+  "updateType": "optional",
+
+  // New version mein kya-kya change hua hai.
+  // Ye details update dialog mein show hongi.
+  "releaseNotes": [
+    "New features added",
+    "Performance improvements",
+    "Bug fixes"
+  ],
+
+  // Latest APK ka direct GitHub Release download URL.
+  "apkUrl": "GITHUB_RELEASE_APK_URL",
+
+  // APK ki SHA-256 hash.
+  // Downloaded APK ki integrity verify karne ke liye.
+  "sha256": "APK_SHA256_HASH"
+}
