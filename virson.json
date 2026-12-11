@@ -1,12 +1,10 @@
 
 {
-  "app_name": "Quotagram",
-  "latest_version": "1.0",
-  "latest_version_code": 1,
-  "minimum_supported_version_code": 1,
-  "release_notes": "Initial release",
-  "download": {
-    "apk_url": null,
-    "sha256": null
-  }
+  "name": "Quotagram",
+  "versionCode": 1,
+  "versionName": "1.0",
+  "updateType": "optional",
+  "releaseNotes": "Initial release",
+  "apkUrl": null,
+  "sha256": null
 }
